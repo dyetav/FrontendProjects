@@ -1,17 +1,27 @@
 * {
     margin: 0;
+    padding: 0;
+    box-sizing: border-box;
 }
 
 body {
     font-family: 'Courier New', Courier, monospace;
+    background: rgb(255,255,255);
+    background: linear-gradient(135deg, rgba(255,255,255,1) 7%, rgba(8,84,173,1) 100%);
+    background-repeat: no-repeat;
+    background-size: cover;
+    height: 100vh;
+    display: flex;
+    justify-content: center;
+    align-items: center;
 }
 
 .container {
-    background-color: azure;
+    background-color: rgb(188, 231, 231);
     margin: 50px auto;
     width: 400px;
     height: 500px;
-    border: 1px solid black;
+    border: 1px solid rgb(188, 231, 231);
     border-radius: 10px;
     box-shadow: -2px -2px 5px grey;
     display: flex;

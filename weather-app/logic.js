@@ -18,6 +18,7 @@ function getIcon(condition) {
         case 'Partly cloudy':
             icon = "mist.png";
             break;
+        case 'Sunny':
         case 'Clear':
             icon = "clear.png";
             break;
@@ -27,7 +28,6 @@ function getIcon(condition) {
         case 'Mist':
             icon = "mist.png";
             break;
-
     }
     return icon;
 }
